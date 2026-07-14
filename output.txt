@@ -1,0 +1,3490 @@
+[
+
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 10,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 10,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 10,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 12,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 10,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 13,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 10,
+		"deaths": 0
+	},
+	{
+		"county": "Salt Lake",
+		"state": "Utah",
+		"fips": 49035,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Marin",
+		"state": "California",
+		"fips": 6041,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Napa",
+		"state": "California",
+		"fips": 6055,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Sonoma",
+		"state": "California",
+		"fips": 6097,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 13,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 10,
+		"deaths": 0
+	},
+	{
+		"county": "Salt Lake",
+		"state": "Utah",
+		"fips": 49035,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Marin",
+		"state": "California",
+		"fips": 6041,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Napa",
+		"state": "California",
+		"fips": 6055,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Sonoma",
+		"state": "California",
+		"fips": 6097,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 13,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 10,
+		"deaths": 0
+	},
+	{
+		"county": "Salt Lake",
+		"state": "Utah",
+		"fips": 49035,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Marin",
+		"state": "California",
+		"fips": 6041,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Napa",
+		"state": "California",
+		"fips": 6055,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Sonoma",
+		"state": "California",
+		"fips": 6097,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 13,
+		"deaths": 0
+	},
+	{
+		"county": "Washington",
+		"state": "Oregon",
+		"fips": 41067,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Salt Lake",
+		"state": "Utah",
+		"fips": 49035,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "King",
+		"state": "Washington",
+		"fips": 53033,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Marin",
+		"state": "California",
+		"fips": 6041,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Napa",
+		"state": "California",
+		"fips": 6055,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Sonoma",
+		"state": "California",
+		"fips": 6097,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 13,
+		"deaths": 0
+	},
+	{
+		"county": "Washington",
+		"state": "Oregon",
+		"fips": 41067,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Salt Lake",
+		"state": "Utah",
+		"fips": 49035,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "King",
+		"state": "Washington",
+		"fips": 53033,
+		"cases": 4,
+		"deaths": 1
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Alameda",
+		"state": "California",
+		"fips": 6001,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Marin",
+		"state": "California",
+		"fips": 6041,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Napa",
+		"state": "California",
+		"fips": 6055,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 7,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 12,
+		"deaths": 0
+	},
+	{
+		"county": "Sonoma",
+		"state": "California",
+		"fips": 6097,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Hillsborough",
+		"state": "Florida",
+		"fips": 12057,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Manatee",
+		"state": "Florida",
+		"fips": 12081,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 13,
+		"deaths": 0
+	},
+	{
+		"county": "New York City",
+		"state": "New York",
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Washington",
+		"state": "Oregon",
+		"fips": 41067,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Unknown",
+		"state": "Rhode Island",
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Salt Lake",
+		"state": "Utah",
+		"fips": 49035,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "King",
+		"state": "Washington",
+		"fips": 53033,
+		"cases": 11,
+		"deaths": 3
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Alameda",
+		"state": "California",
+		"fips": 6001,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Marin",
+		"state": "California",
+		"fips": 6041,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Napa",
+		"state": "California",
+		"fips": 6055,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Placer",
+		"state": "California",
+		"fips": 6061,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Mateo",
+		"state": "California",
+		"fips": 6081,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 9,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 12,
+		"deaths": 0
+	},
+	{
+		"county": "Sonoma",
+		"state": "California",
+		"fips": 6097,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Hillsborough",
+		"state": "Florida",
+		"fips": 12057,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Manatee",
+		"state": "Florida",
+		"fips": 12081,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Fulton",
+		"state": "Georgia",
+		"fips": 13121,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Norfolk",
+		"state": "Massachusetts",
+		"fips": 25021,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 13,
+		"deaths": 0
+	},
+	{
+		"county": "Grafton",
+		"state": "New Hampshire",
+		"fips": 33009,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "New York City",
+		"state": "New York",
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Washington",
+		"state": "Oregon",
+		"fips": 41067,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Unknown",
+		"state": "Rhode Island",
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Salt Lake",
+		"state": "Utah",
+		"fips": 49035,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "King",
+		"state": "Washington",
+		"fips": 53033,
+		"cases": 15,
+		"deaths": 6
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Walla Walla",
+		"state": "Washington",
+		"fips": 53071,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Alameda",
+		"state": "California",
+		"fips": 6001,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Contra Costa",
+		"state": "California",
+		"fips": 6013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Marin",
+		"state": "California",
+		"fips": 6041,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Napa",
+		"state": "California",
+		"fips": 6055,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Orange",
+		"state": "California",
+		"fips": 6059,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "Placer",
+		"state": "California",
+		"fips": 6061,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Sacramento",
+		"state": "California",
+		"fips": 6067,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Diego",
+		"state": "California",
+		"fips": 6073,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "San Francisco",
+		"state": "California",
+		"fips": 6075,
+		"cases": 3,
+		"deaths": 0
+	},
+	{
+		"county": "San Mateo",
+		"state": "California",
+		"fips": 6081,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Santa Clara",
+		"state": "California",
+		"fips": 6085,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Solano",
+		"state": "California",
+		"fips": 6095,
+		"cases": 12,
+		"deaths": 0
+	},
+	{
+		"county": "Sonoma",
+		"state": "California",
+		"fips": 6097,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Hillsborough",
+		"state": "Florida",
+		"fips": 12057,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Manatee",
+		"state": "Florida",
+		"fips": 12081,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Fulton",
+		"state": "Georgia",
+		"fips": 13121,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Cook",
+		"state": "Illinois",
+		"fips": 17031,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Norfolk",
+		"state": "Massachusetts",
+		"fips": 25021,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Suffolk",
+		"state": "Massachusetts",
+		"fips": 25025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Douglas",
+		"state": "Nebraska",
+		"fips": 31055,
+		"cases": 13,
+		"deaths": 0
+	},
+	{
+		"county": "Grafton",
+		"state": "New Hampshire",
+		"fips": 33009,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "New York City",
+		"state": "New York",
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Wake",
+		"state": "North Carolina",
+		"fips": 37183,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Washington",
+		"state": "Oregon",
+		"fips": 41067,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Unknown",
+		"state": "Rhode Island",
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Bexar",
+		"state": "Texas",
+		"fips": 48029,
+		"cases": 11,
+		"deaths": 0
+	},
+	{
+		"county": "Salt Lake",
+		"state": "Utah",
+		"fips": 49035,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "King",
+		"state": "Washington",
+		"fips": 53033,
+		"cases": 22,
+		"deaths": 10
+	},
+	{
+		"county": "Snohomish",
+		"state": "Washington",
+		"fips": 53061,
+		"cases": 5,
+		"deaths": 0
+	},
+	{
+		"county": "Spokane",
+		"state": "Washington",
+		"fips": 53063,
+		"cases": 4,
+		"deaths": 0
+	},
+	{
+		"county": "Walla Walla",
+		"state": "Washington",
+		"fips": 53071,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Dane",
+		"state": "Wisconsin",
+		"fips": 55025,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Maricopa",
+		"state": "Arizona",
+		"fips": 4013,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Alameda",
+		"state": "California",
+		"fips": 6001,
+		"cases": 2,
+		"deaths": 0
+	},
+	{
+		"county": "Contra Costa",
+		"state": "California",
+		"fips": 6013,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Humboldt",
+		"state": "California",
+		"fips": 6023,
+		"cases": 1,
+		"deaths": 0
+	},
+	{
+		"county": "Los Angeles",
+		"state": "California",
+		"fips": 6037,
+		"cases": 7,
+		"deaths": 0
+	},
+	{
+		"county": "Marin",
+		"state": "California",
+		"fips": 6041,
+		"cases": 1,
+		"deaths": 0
+	}
+]
